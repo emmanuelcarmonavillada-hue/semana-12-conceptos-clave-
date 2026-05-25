@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semana 12 - Pruebas de interacción</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="encabezado">
+    <div>
+      <p class="etiqueta">Vereda El Progreso</p>
+      <h1>Registro a talleres rurales</h1>
+      <p>
+        Página de práctica para diseñar casos de prueba, ejecutar escenarios de uso
+        y verificar la interacción de una aplicación web.
+      </p>
+    </div>
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <a href="#inicio">Inicio</a>
+    <a href="#talleres">Talleres</a>
+    <a href="#registro">Registro</a>
+    <a href="#pruebas">Pruebas</a>
+  </nav>
+
+  <main>
+    <section id="inicio" class="tarjeta">
+      <h2>Objetivo de la práctica</h2>
+      <p>
+        Comprobar si una página web responde correctamente a las acciones del usuario:
+        clics, envío de formularios, validaciones y navegación.
+      </p>
+      <button id="btnBienvenida" class="boton">Mostrar bienvenida</button>
+      <p id="mensajeBienvenida" class="mensaje" aria-live="polite"></p>
+    </section>
+
+    <section id="talleres" class="tarjeta">
+      <h2>Talleres disponibles</h2>
+      <div class="grid">
+        <article>
+          <h3>Tecnología rural</h3>
+          <p>Uso básico de herramientas digitales para proyectos comunitarios.</p>
+        </article>
+        <article>
+          <h3>Agricultura sostenible</h3>
+          <p>Registro y seguimiento de cultivos con apoyo de herramientas web.</p>
+        </article>
+        <article>
+          <h3>Emprendimiento local</h3>
+          <p>Presentación digital de productos y servicios de la vereda.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="registro" class="tarjeta">
+      <h2>Formulario de inscripción</h2>
+      <p>
+        Prueba el formulario con datos correctos e incorrectos. Luego registra los resultados
+        en la tabla de casos de prueba.
+      </p>
+
+      <form id="formRegistro" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" placeholder="Ejemplo: Ana Pérez" />
+          <small id="errorNombre" class="error"></small>
+        </div>
+
+        <div class="campo">
+          <label for="edad">Edad</label>
+          <input id="edad" name="edad" type="number" placeholder="Ejemplo: 15" />
+          <small id="errorEdad" class="error"></small>
+        </div>
+
+        <div class="campo">
+          <label for="telefono">Número de contacto</label>
+          <input id="telefono" name="telefono" type="text" placeholder="10 dígitos" />
+          <small id="errorTelefono" class="error"></small>
+        </div>
+
+        <div class="campo">
+          <label for="taller">Taller</label>
+          <select id="taller" name="taller">
+            <option value="">Selecciona una opción</option>
+            <option value="tecnologia">Tecnología rural</option>
+            <option value="agricultura">Agricultura sostenible</option>
+            <option value="emprendimiento">Emprendimiento local</option>
+          </select>
+          <small id="errorTaller" class="error"></small>
+        </div>
+
+        <div class="acciones">
+          <button type="submit" class="boton">Enviar inscripción</button>
+          <button type="button" id="btnLimpiar" class="boton secundario">Limpiar</button>
+        </div>
+
+        <p id="resultadoFormulario" class="resultado" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="pruebas" class="tarjeta">
+      <h2>Lista rápida de verificación</h2>
+      <ul class="checklist">
+        <li>¿El botón de bienvenida muestra un mensaje?</li>
+        <li>¿El formulario impide enviar campos vacíos?</li>
+        <li>¿La edad debe ser mayor o igual a 13?</li>
+        <li>¿El teléfono debe tener exactamente 10 dígitos?</li>
+        <li>¿El selector de taller exige una opción válida?</li>
+        <li>¿El botón limpiar borra los campos y mensajes?</li>
+        <li>¿La página se ve bien en celular?</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Semana 12 · Diseño y ejecución de pruebas · Práctica en HTML, CSS y JavaScript</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

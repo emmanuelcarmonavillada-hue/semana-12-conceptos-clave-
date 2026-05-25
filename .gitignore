@@ -1,0 +1,129 @@
+# =========================================================
+# VARIABLES DE ENTORNO
+# =========================================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+backend/.env
+desktop-app/.env
+download-page/.env
+
+
+# =========================================================
+# CREDENCIALES PRIVADAS / FIREBASE / CLOUDINARY
+# =========================================================
+firebase-service-account.json
+backend/firebase-service-account.json
+backend/firebase-service-acco*.json
+serviceAccountKey.json
+backend/serviceAccountKey.json
+*-firebase-adminsdk-*.json
+
+# Nunca subir claves privadas
+*.pem
+*.key
+*.crt
+
+
+# =========================================================
+# DEPENDENCIAS
+# =========================================================
+node_modules/
+backend/node_modules/
+desktop-app/node_modules/
+download-page/node_modules/
+
+
+# =========================================================
+# LOGS
+# =========================================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# =========================================================
+# BUILDS / SALIDAS DE PRODUCCIÓN
+# =========================================================
+dist/
+build/
+out/
+release/
+
+backend/dist/
+backend/build/
+
+desktop-app/dist/
+desktop-app/build/
+desktop-app/out/
+desktop-app/release/
+
+download-page/dist/
+download-page/build/
+
+
+# =========================================================
+# VIDEOS, EVIDENCIAS O ARCHIVOS MULTIMEDIA LOCALES
+# =========================================================
+*.webm
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+recordings/
+videos/
+evidencias/
+evidence/
+captures/
+screenshots/
+desktop-app/recordings/
+desktop-app/videos/
+desktop-app/evidencias/
+backend/uploads/
+
+
+# =========================================================
+# PARTE DOCENTE / MATERIAL PRIVADO
+# =========================================================
+docente/
+Docente/
+parte-docente/
+parte_docente/
+material-docente/
+material_docente/
+teacher/
+teachers/
+admin-docente/
+panel-docente/
+
+backend/docente/
+backend/parte-docente/
+desktop-app/docente/
+desktop-app/parte-docente/
+download-page/docente/
+
+
+# =========================================================
+# ARCHIVOS DEL SISTEMA OPERATIVO / EDITORES
+# =========================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+
+
+# =========================================================
+# CACHE
+# =========================================================
+.cache/
+.parcel-cache/
+.eslintcache

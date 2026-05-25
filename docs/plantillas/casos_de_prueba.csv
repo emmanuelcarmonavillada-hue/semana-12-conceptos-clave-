@@ -1,0 +1,11 @@
+ID,Funcionalidad,Escenario de uso,Datos de entrada,Pasos,Resultado esperado,Resultado obtenido,Estado,Observaciones
+CP-01,Botón bienvenida,Usuario presiona botón,Clic en Mostrar bienvenida,"1. Abrir página; 2. Presionar botón","Muestra mensaje de bienvenida",,Pendiente,
+CP-02,Nombre obligatorio,Formulario incompleto,Nombre vacío,"1. Dejar nombre vacío; 2. Completar demás campos; 3. Enviar","Muestra error en nombre",,Pendiente,
+CP-03,Edad mínima,Usuario menor de 13 años,Edad 10,"1. Completar formulario; 2. Ingresar edad 10; 3. Enviar","No permite enviar y muestra error de edad",,Pendiente,
+CP-04,Edad válida,Usuario con edad permitida,Edad 13,"1. Completar formulario válido con edad 13; 2. Enviar","Permite enviar si los demás datos son válidos",,Pendiente,
+CP-05,Teléfono incompleto,Contacto con pocos dígitos,31545,"1. Completar formulario; 2. Ingresar teléfono incompleto; 3. Enviar","Muestra error de teléfono",,Pendiente,
+CP-06,Teléfono con más dígitos,Contacto demasiado largo,31512345678,"1. Completar formulario; 2. Ingresar 11 dígitos; 3. Enviar","Muestra error de teléfono",,Pendiente,
+CP-07,Taller obligatorio,No selecciona taller,Taller vacío,"1. Completar nombre edad teléfono; 2. No seleccionar taller; 3. Enviar","Muestra error de taller",,Pendiente,
+CP-08,Envío correcto,Formulario válido,Datos válidos,"1. Completar todos los campos correctamente; 2. Enviar","Muestra confirmación de inscripción",,Pendiente,
+CP-09,Limpiar formulario,Usuario borra información,Clic en Limpiar,"1. Escribir datos; 2. Generar errores; 3. Presionar limpiar","Borra campos y mensajes",,Pendiente,
+CP-10,Vista móvil,Usuario usa celular,Pantalla pequeña,"1. Activar vista móvil; 2. Revisar menú y formulario","La página se adapta correctamente",,Pendiente,
