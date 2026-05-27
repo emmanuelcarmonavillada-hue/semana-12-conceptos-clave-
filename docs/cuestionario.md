@@ -60,3 +60,18 @@ Responde después de ejecutar las pruebas.
 
 ## Respuestas sugeridas para selección múltiple
 1-B, 2-A, 3-B, 4-B, 5-A, 6-B, 7-A, 8-B.
+
+## Mis respuestas
+
+1. B
+2. A
+3. B
+4. B
+5. A
+6. B
+7. A
+8. B
+
+9. Error encontrado: la validación de edad permitía menores de 13 años porque el condicional usaba un umbral incorrecto. Cómo lo detecté: se probó el caso con edad 10 y la página no mostraba el error esperado; además la revisión del código mostró el condicional erróneo. Solución: corregir la condición para exigir edad >= 13 en `src/app.js`.
+
+10. Caso más importante: la validación del formulario completo (CP-08 Envío correcto). Justificación: asegura que todos los campos obligatorios y las reglas (edad mínima, teléfono de 10 dígitos, selección de taller) funcionen en conjunto; si esto falla, el sistema puede aceptar inscripciones inválidas o bloquear usuarios válidos.

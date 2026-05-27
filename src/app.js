@@ -49,18 +49,15 @@ formRegistro.addEventListener("submit", function (evento) {
     formularioValido = false;
   }
 
-  // ERROR INTENCIONAL:
   // La regla correcta es edad mayor o igual a 13.
-  // Revisa este condicional y corrígelo.
-  if (Number(edad.value) < 12) {
+  if (Number(edad.value) < 13 || isNaN(Number(edad.value))) {
     errorEdad.textContent = "La edad debe ser mayor o igual a 13 años.";
     formularioValido = false;
   }
 
-  // ERROR INTENCIONAL:
-  // La regla correcta exige exactamente 10 dígitos.
-  // Esta validación permite algunos casos incorrectos.
-  if (telefono.value.trim().length < 10) {
+  // Validación: exactamente 10 dígitos numéricos (sin contar espacios ni símbolos)
+  const digitosTelefono = telefono.value.replace(/\D/g, "");
+  if (digitosTelefono.length !== 10) {
     errorTelefono.textContent = "El teléfono debe tener exactamente 10 dígitos.";
     formularioValido = false;
   }
@@ -83,10 +80,8 @@ formRegistro.addEventListener("submit", function (evento) {
 
 btnLimpiar.addEventListener("click", function () {
   formRegistro.reset();
-
-  // TODO:
-  // El botón limpia los campos, pero también debería borrar mensajes de error
-  // y el mensaje de resultado.
+  // Borrar también mensajes de error y el resultado
+  limpiarMensajes();
 });
 
 function limpiarMensajes() {
